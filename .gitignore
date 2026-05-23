@@ -1,0 +1,11 @@
+# Ignore build artifacts and dependencies
+admin/node_modules/
+admin/.next/
+admin/.next-admin/
+admin/tsconfig.tsbuildinfo
+
+# Optional editor and OS files
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
